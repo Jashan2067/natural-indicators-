@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural Indicators and pH Detection — Interactive Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-head">
+    <p class="eyebrow">School science project &middot; acids, bases &amp; nature</p>
+    <h1>Natural Indicators and pH Detection</h1>
+    <p class="subtitle">Drag a natural indicator dropper onto a beaker of solution to test its pH. Watch the colour (or smell) change in real time, then read the verdict.</p>
+  </header>
+
+  <!-- INSTRUCTIONS -->
+  <div class="instructions" id="instructions">
+    <span class="instr-step"><span class="instr-num">1</span> Pick a <strong>solution</strong> below</span>
+    <span class="instr-arrow">&rarr;</span>
+    <span class="instr-step"><span class="instr-num">2</span> Drag an <strong>indicator dropper</strong> onto the beaker</span>
+    <span class="instr-arrow">&rarr;</span>
+    <span class="instr-step"><span class="instr-num">3</span> Read the <strong>result</strong></span>
+  </div>
+
+  <div class="lab-grid">
+
+    <!-- LEFT: SOLUTIONS -->
+    <div class="panel" id="solutionPanel">
+      <h2>Solutions</h2>
+      <p class="hint">Click a solution to fill the test beaker on the right. Each has a different everyday pH.</p>
+      <div class="solution-list" id="solutionList"></div>
+    </div>
+
+    <!-- CENTER: STAGE / BEAKER -->
+    <div class="panel stage-panel">
+      <h2>Test beaker</h2>
+      <p class="hint" id="beakerHint">Choose a solution, then drag a dropper here.</p>
+
+      <div class="beaker-zone" id="beakerZone">
+        <div class="beaker-wrap" id="beakerWrap"></div>
+        <div class="drop-pulse" id="dropPulse"></div>
+      </div>
+
+      <div class="result-card" id="resultCard">
+        <p class="result-placeholder">No test run yet. Drag an indicator onto the beaker to begin.</p>
+      </div>
+
+      <button class="reset-btn" id="resetBtn">Reset beaker</button>
+    </div>
+
+    <!-- RIGHT: INDICATORS / DROPPERS -->
+    <div class="panel" id="indicatorPanel">
+      <h2>Natural indicators</h2>
+      <p class="hint">Drag a dropper onto the beaker. Each indicator reacts differently to acids and bases.</p>
+      <div class="dropper-list" id="dropperList"></div>
+    </div>
+
+  </div>
+
+  <!-- REFERENCE TABLE -->
+  <section class="ref-table">
+    <h2>Reference: how each indicator behaves</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Indicator</th>
+            <th>Lemon juice<br><span class="ph-note">pH ~2 (acid)</span></th>
+            <th>Vinegar<br><span class="ph-note">pH ~3 (acid)</span></th>
+            <th>Water<br><span class="ph-note">pH 7 (neutral)</span></th>
+            <th>Baking soda<br><span class="ph-note">pH ~9 (base)</span></th>
+            <th>Soap solution<br><span class="ph-note">pH ~11 (base)</span></th>
+          </tr>
+        </thead>
+        <tbody id="refTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Colours are illustrative approximations for educational purposes &middot; built for a classroom pH demonstration
+    <h3>MADE BY JASHANPREET SINGH</h3>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
